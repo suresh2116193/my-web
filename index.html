@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitLife Pro</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: white;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: black;
+}
+
+nav h1 {
+    color: #00ff99;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00ff99;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.9)),
+    url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438') center/cover;
+}
+
+.hero h2 {
+    font-size: 60px;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.btn {
+    padding: 12px 25px;
+    background: #00ff99;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: scale(1.1);
+}
+
+/* SECTIONS */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1c1c1c;
+    margin: 15px;
+    padding: 25px;
+    width: 250px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: #00ff99;
+    color: black;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>FitLife Pro</h1>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h2>Train Hard. Stay Fit.</h2>
+    <p>Build your best body with expert guidance</p>
+    <button class="btn">Join Now</button>
+</section>
+
+<section class="section">
+    <h2>Our Services</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Personal Training</h3>
+            <p>Custom workout plans for your goals.</p>
+        </div>
+
+        <div class="card">
+            <h3>Nutrition Plans</h3>
+            <p>Healthy diet guidance for better results.</p>
+        </div>
+
+        <div class="card">
+            <h3>Online Coaching</h3>
+            <p>Train from anywhere in the world.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2>About Us</h2>
+    <p>We help people transform their body and lifestyle with professional fitness coaching and personalized programs.</p>
+</section>
+
+<footer>
+    <p>© 2026 FitLife Pro | All Rights Reserved</p>
+</footer>
+<script src="script.js"></script>
+<button onclick="sayHello()">Click Me</button>
+
+<script>
+function sayHello() {
+    alert("Welcome to FitLife 💪");
+}
+</script>
+</body>
+</html>
